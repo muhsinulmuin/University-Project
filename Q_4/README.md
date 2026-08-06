@@ -72,34 +72,22 @@ Press any key to continue.
 
 #### Detailed Line-by-Line Code Analysis
 
-1. **Header Includes and Variable Declaration**
-   * `#include <stdio.h>` imports the standard I/O library (`printf`, `scanf`).
-   * $M = 8$ and $N = 2$ are hardcoded constants derived from the Student ID (`26*-16-***`), not user input.
-   * Quantities $A$ and $B$ are calculated from $M$ and $N$ using the dynamic ID logic formulas.
-   * `Price_Thermometer` (180.0) and `Price_Glucose` (220.0) are fixed unit prices.
-   * `total_Bill`, `discount_Rate`, `Discount_Amount`, and `final_Payable` are `float` types to handle monetary values with precision.
 
-2. **Calculating Quantities**
-   * $A = M + 4 = 8 + 4 = 12$ thermometer strips
-   * $B = N + 2 = 2 + 2 = 4$ glucose test packs
+## 🔍 Detailed Code Analysis
 
-3. **Computing Total Bill**
-   * $\text{total\_Bill} = (A \times 180) + (B \times 220) = (12 \times 180) + (4 \times 220) = 2160 + 880 = 3040.00\text{ TK}$
-
-4. **Three-Tier Discount Decision**
-   * Condition 1: `if (total_Bill > 2500)`
-   * Since $3040 > 2500$ is true, `discount_Rate = 0.18` (18%).
-   * Evaluates conditions sequentially and stops at the first true condition; the `else-if` and `else` branches are never reached.
-   * This structure avoids redundant checks and overlapping conditions.
-
-5. **Calculating Discount and Final Amount**
-   * $\text{discount\_Amount} = 3040.00 \times 0.18 = 547.20\text{ TK}$
-   * $\text{final\_Payable} = 3040.00 - 547.20 = 2492.80\text{ TK}$
-
-6. **Formatted Output**
-   * `printf("...%d", A)` prints the integer quantity.
-   * `printf("...%.2f", total_Bill)` prints floats with exactly 2 decimal places, appropriate for currency.
-   * `printf("...%.0f%%", discount_Rate * 100)` prints the rate as a whole percentage with a literal `%` from `%%`.
+1. **Header Includes and Variable Declaration:**
+   - `#include <stdio.h>` handles standard I/O (`printf`).
+   - $M = 8$ and $N = 2$ are hardcoded constants derived from ID `262-16-082`.
+   - Floating-point variables handle financial numbers with proper precision.
+2. **Calculating Quantities:**
+   - $A = 8 + 4 = 12$
+   - $B = 2 + 2 = 4$
+3. **Computing Total Bill:**
+   - $\text{total\_Bill} = (12 \times 180) + (4 \times 220) = 2160 + 880 = 3040.00\text{ TK}$.
+4. **Three-Tier Discount Decision:**
+   - Since $3040 > 2500$, the first condition evaluates to `true`, selecting an **18%** discount. The rest of the `else-if` chain is bypassed.
+5. **Formatted Output:**
+   - `%.2f` specifier ensures two decimal places for financial amounts (e.g., `3040.00 TK`).
 
 ---
 ## Calculation Trace
