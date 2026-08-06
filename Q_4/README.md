@@ -73,7 +73,7 @@ Press any key to continue.
 #### Detailed Line-by-Line Code Analysis
 
 
-## 🔍 Detailed Code Analysis
+## Detailed Code Analysis
 
 1. **Header Includes and Variable Declaration:**
    - `#include <stdio.h>` handles standard I/O (`printf`).
