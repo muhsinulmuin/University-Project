@@ -123,5 +123,5 @@ Press any key to continue.
 
 ## My Observation
 Task-3 was the shortest program of the three, but it took the most trial and error thinking to get the mental model right specifically, understanding that the inner loop's boundary (j <= i) had to reference the outer loop's variable rather than a fixed number. My first attempt at understanding this on paper used j <= R by mistake, which would have printed the full '1234' on every row instead of a growing triangle; walking through the trace by hand for each value of i was what made the difference between the two conditions click.
-I also noticed how much the placement of a single printf("\n") statement matters moving it inside the inner loop instead of after it would break the whole pattern, even though the rest of the logic would look identical at a glance. That reinforced for me that in nested loops, indentation and statement placement aren't just style — they define which loop a statement actually belongs to.
+I also noticed how much the placement of a single printf("\n") statement matters moving it inside the inner loop instead of after it would break the whole pattern, even though the rest of the logic would look identical at a glance. That reinforced for me that in nested loops, indentation and statement placement aren't just style. They define which loop a statement actually belongs to.
 
