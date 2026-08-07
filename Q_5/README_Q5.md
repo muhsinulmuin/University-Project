@@ -1,4 +1,4 @@
-##### Lab Part (Q5)
+# Lab Part (Q5)
 # Task 2: RoboDesk's Campus Service Kiosk
 
 **Q5 | 10 Marks | CO 4| Apply - L3**
@@ -75,9 +75,9 @@ This program simulates an interactive information Kiosk. It presents a 5-option 
 
 
 ## Complete C Source Code
-RoboDesk's Campus Service Kiosk (https://github.com/muhsinulmuin/Semester-Assignment-Summer-26/blob/71f3832bf3915c733b4516eba9aa5795641bb9cd/Q_5/RoboDesk's%20Campus%20Service%20Kisok.c)
+[RoboDesk's Campus Service Kiosk](https://github.com/muhsinulmuin/Semester-Assignment-Summer-26/blob/71f3832bf3915c733b4516eba9aa5795641bb9cd/Q_5/RoboDesk's%20Campus%20Service%20Kisok.c)
 
-#### Output
+## Output
 
 ---- RoboDesk Campus Service Kisok ----
 
