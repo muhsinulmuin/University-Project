@@ -26,7 +26,7 @@ All programs were compiled and tested with **GCC** and produce verified, correct
 | Task | Question | Concept Tested | Marks |
 |---|---|---|---|
 | [Task-1: MediBot's Smart Health Kit Billing](https://github.com/muhsinulmuin/Semester-Assignment-Summer-26/tree/5f1d66909521e56870e106ea46a986740ce7f09f/Q_4) | Q4 | `if-else-if` conditional branching | 10 |
-| [Task-2: RoboDesk's Campus Service Kiosk](./task2-robodesk-kiosk/) | Q5 | `do-while` loop, `switch-case`, arrays, linear search | 10 |
+| [Task-2: RoboDesk's Campus Service Kiosk](https://github.com/muhsinulmuin/Semester-Assignment-Summer-26/tree/a2fa28b462ddd340106244520e74181a4f6b0bcc/Q_5) | Q5 | `do-while` loop, `switch-case`, arrays, linear search | 10 |
 | [Task-3: AeroBot's Drone Signal Pattern](./task3-aerobot-pattern/) | Q6 | Nested `for` loops | 5 |
 
 Click each task above to see its full explanation: objective, overview, algorithm, flowchart, variables, input handling, condition logic, calculation trace, sample output, and personal observations.
