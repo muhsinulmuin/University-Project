@@ -8,7 +8,7 @@ A medical bot named MediBot Counter operates during DIU's Smarth Health Camp, se
 
 ## Objective
 
-To design and implement a C program that calculates the total bill for items purchased at the MediBot health booth, applies a tiered discount based on the total amount, and displays the total bill, discount amount, and final payable amount — using quantities derived dynamically from the student's ID (M and N).
+To design and implement a C program that calculates the total bill for items purchased at the MediBot health booth, applies a tiered discount based on the total amount, and displays the total bill, discount amount, and final payable amount - using quantities derived dynamically from the student's ID (M and N).
 
 ## Overview
 
@@ -77,15 +77,15 @@ Press any key to continue.
 
 1. **Header Includes and Variable Declaration:**
    - `#include <stdio.h>` handles standard I/O (`printf`).
-   - $M = 8$ and $N = 2$ are hardcoded constants derived from ID `262-16-082`.
+   - M = 8 and N = 2 are hardcoded constants derived from ID `262-16-082`.
    - Floating-point variables handle financial numbers with proper precision.
 2. **Calculating Quantities:**
-   - $A = 8 + 4 = 12$
-   - $B = 2 + 2 = 4$
+   - A = 8 + 4 = 12
+   - B = 2 + 2 = 4
 3. **Computing Total Bill:**
-   - $\text{total\_Bill} = (12 \times 180) + (4 \times 220) = 2160 + 880 = 3040.00\text{ TK}$.
+   - \text{total\_Bill} = (12 \times 180) + (4 \times 220) = 2160 + 880 = 3040.00\text{ TK}.
 4. **Three-Tier Discount Decision:**
-   - Since $3040 > 2500$, the first condition evaluates to `true`, selecting an **18%** discount. The rest of the `else-if` chain is bypassed.
+   - Since 3040 > 2500, the first condition evaluates to `true`, selecting an **18%** discount. The rest of the `else-if` chain is bypassed.
 5. **Formatted Output:**
    - `%.2f` specifier ensures two decimal places for financial amounts (e.g., `3040.00 TK`).
 
