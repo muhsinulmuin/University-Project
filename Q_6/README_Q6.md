@@ -13,12 +13,12 @@ This task demonstrates nested loop logic and dynamic variable calculation based 
 ---
 
 ## Objective
-To design and implement a C program that prints a right-angled numeric triangle pattern using nested loops, where the number of rows is calculated dynamically from the student's ID.
+To design and implement a C program that prints a right - angled numeric triangle pattern using nested loops, where the number of rows is calculated dynamically from the student's ID.
 
 ---
 
 ## Overview
-This program is a classic pattern-printing exercise used to build comfort with nested loops. An outer loop controls which row is currently being built, while an inner loop determines how many digits (and which digits) appear on that row. The number of rows, R, is not fixed in the code — it is derived from the student's ID digit M using a modulo operation, adhering to the assignment's **Dynamic ID Logic** requirements.
+This program is a classic pattern-printing exercise used to build comfort with nested loops. An outer loop controls which row is currently being built, while an inner loop determines how many digits (and which digits) appear on that row. The number of rows, R, is not fixed in the code - it is derived from the student's ID digit M using a modulo operation, adhering to the assignment's **Dynamic ID Logic** requirements.
 
 ---
 
