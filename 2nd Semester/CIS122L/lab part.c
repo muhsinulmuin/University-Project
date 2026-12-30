@@ -105,7 +105,7 @@ int main()
  high=ptr->value;
  ptr=ptr->next;
  }
- /* find the highest value which is smaller than 'high' (distinct) */
+
  ptr=h;
  while(ptr!=NULL)
  {
@@ -125,7 +125,7 @@ int main()
  {
  printf("Highest value = %.2f\n",high);
  printf("Second-highest distinct value = %.2f\n",second);
- /* delete the node having the second-highest value */
+
  ptr=h;
  prev=NULL;
  while(ptr->value!=second)
@@ -134,9 +134,9 @@ int main()
  ptr=ptr->next;
  }
  if(prev==NULL)
- h=ptr->next; /* deleting the first node */
+ h=ptr->next; 
  else
- prev->next=ptr->next; /* deleting middle/last node */
+ prev->next=ptr->next; 
  free(ptr);
  printf("Node is deleted. Linked list after deletion:\n");
  display();
